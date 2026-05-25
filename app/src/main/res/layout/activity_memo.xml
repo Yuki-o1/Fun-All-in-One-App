@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bwlb6"
+    tools:context="com.example.myapp.AddContentActivity">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <ImageButton
+            android:id="@+id/add"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:text="添加"
+            android:src="@drawable/add2"
+            android:background="@color/colortouming"
+            android:onClick="add"
+            tools:ignore="OnClick" />
+
+        <Button
+            android:id="@+id/btn_one"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="备忘录"
+            android:background="@color/colortouming"
+            android:textColor="@color/colorwhite"
+            android:textSize="27sp" />
+
+    </LinearLayout>
+    <ListView
+        android:id="@+id/list"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="点击添加"
+        android:textColor="#000"
+        android:layout_marginTop="20dp">
+
+    </ListView>
+
+</LinearLayout>

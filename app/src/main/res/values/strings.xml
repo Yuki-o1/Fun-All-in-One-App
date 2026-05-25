@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">MyApp</string>
+    <string name="enter_prompt">欢迎进入解忧杂货店</string>
+</resources>

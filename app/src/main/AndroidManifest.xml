@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.myapp">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+        <activity android:name=".HandWrite"></activity>
+        <activity android:name=".DrawActivity" />
+        <activity android:name=".VideoActivity" />
+        <activity android:name=".WuZiQiActivity" />
+        <activity android:name=".WuZi" />
+        <activity android:name=".CalculatorActivity" />
+        <activity android:name=".AddContentActivity" />
+        <activity android:name=".ShowContent" />
+        <activity android:name=".NoteDb" />
+        <activity android:name=".MyAdapter" />
+        <activity android:name=".MemoActivity" />
+        <activity
+            android:name=".AddContentActivity"
+            tools:ignore="DuplicateActivity" />
+        <activity
+            android:name=".SceneryActivity"
+            android:exported="false" />
+        <activity android:name=".PokeActivity" />
+        <activity android:name=".BarChatActivity" />
+        <activity android:name=".GuideActivity" />
+        <activity android:name=".MainActivity" />
+        <activity android:name=".BaseActivity" />
+        <activity android:name=".SplashActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
